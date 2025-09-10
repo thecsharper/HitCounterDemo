@@ -15,7 +15,7 @@ public class HitCounter
 
     public HitCounter()
     {
-        _timestamps = new List<int>();
+        _timestamps = [];
     }
 
     public void Record(int timestamp)
