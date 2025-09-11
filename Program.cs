@@ -31,10 +31,10 @@ public class HitCounter
     public int Range(int lower, int upper)
     {
         // Use binary search to find the left and right boundaries
-        int leftIndex = _timestamps.BinarySearch(lower);
+        var leftIndex = _timestamps.BinarySearch(lower);
         if (leftIndex < 0) leftIndex = ~leftIndex; // Convert to insertion point
 
-        int rightIndex = _timestamps.BinarySearch(upper);
+        var rightIndex = _timestamps.BinarySearch(upper);
         if (rightIndex < 0) rightIndex = ~rightIndex - 1; // Convert to last valid index
 
         // Ensure indices are within bounds
